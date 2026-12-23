@@ -1,0 +1,32 @@
+name: LifestealHearts
+main: Purav\LifestealHearts\Main
+version: 1.0.0
+api: ["5.0.0"]
+author: Purav
+description: Bedrock Lifesteal - custom hearts, kill steal, mining hearts. Private friends server.
+commands:
+  hearts:
+    description: Apne hearts dekho
+    usage: /hearts
+    permission: lifesteal.player
+  heartinfo:
+    description: Kisi player ke hearts dekho
+    usage: /heartinfo <player>
+    permission: lifesteal.player
+  giveheart:
+    description: "[OP] Player ko Lifesteal Heart item do"
+    usage: /giveheart <player> [amount]
+    permission: lifesteal.admin
+  sethearts:
+    description: "[OP] Player ke hearts set karo"
+    usage: /sethearts <player> <hearts>
+    permission: lifesteal.admin
+  lshelp:
+    description: Lifesteal help dekho
+    usage: /lshelp
+    permission: lifesteal.player
+permissions:
+  lifesteal.player:
+    default: true
+  lifesteal.admin:
+    default: op

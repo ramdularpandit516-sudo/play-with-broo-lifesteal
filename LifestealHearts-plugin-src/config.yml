@@ -1,0 +1,20 @@
+# LifestealHearts config - yahi se balance badal sakte ho. 1 heart = 2 HP.
+start-hearts: 10
+max-hearts: 20
+min-hearts: 1
+welcome-heart: true
+lose-heart-on-any-death: true
+drop-heart-on-nonplayer-death: true
+mining-cooldown-seconds: 20
+# Mining chances (percent) - ore mine karne par itne % chance se 1 Lifesteal Heart milega
+mining-chances:
+  ancient-debris: 15
+  emerald: 10
+  diamond: 8
+  nether-gold: 5
+  gold: 4
+  redstone: 3
+  lapis: 3
+  iron: 2
+  copper: 1
+  coal: 1
